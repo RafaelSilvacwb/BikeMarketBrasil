@@ -1,0 +1,16 @@
+/* Custom styles for BikeMarket Brasil */
+
+/* Ensure cards in the featured section have equal height */
+.featured .row {
+  align-items: stretch;
+}
+
+.featured .card {
+  height: 100%;
+}
+
+/* Ensure card images have equal height */
+.featured .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
